@@ -45,3 +45,4 @@ The app will be available at `http://localhost:3000`
 - Production-ready build configuration
 
 # yearbook
+# yearbook
